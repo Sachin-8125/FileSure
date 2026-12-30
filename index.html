@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f1" />
+    <meta
+      name="description"
+      content="Check and decode Indian company and LLP identification numbers."
+    />
+    <title>CIN &amp; LLPIN Checker · FileSure Tools</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect x="5" y="10" width="14" height="11" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+    </svg>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="FileSure Tools home">
+          <span class="brand-mark" aria-hidden="true"
+            ><svg viewBox="0 0 32 32">
+              <path d="M7 6h18v5H12v4h10v5H12v7H7z" fill="currentColor" />
+              <path
+                d="m20 23 3 3 5-7"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></span>
+          <span class="brand-name">FileSure</span
+          ><span class="brand-divider"></span
+          ><span class="brand-tools">Tools</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#how-it-works">How it works</a
+          ><a href="#format-guide">Format guide</a>
+        </nav>
+      </div>
+    </header>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span> Company research tools
+          </div>
+          <h1 id="page-title">
+            CIN &amp; LLPIN checker<span class="title-dot">.</span>
+          </h1>
+          <p>
+            Decode Indian corporate identifiers in seconds. Paste a list to
+            check its format and understand what each number tells you.
+          </p>
+        </div>
+        <div
+          class="identifier-art"
+          aria-label="Example CIN L17110MH1973PLC019786, showing listing, industry, state, year, type and registration number"
+        >
+          <div class="art-top">
+            <span>Identifier anatomy</span
+            ><span class="art-index">FIG. 01</span>
+          </div>
+          <div class="code-strip" aria-hidden="true">
+            <span class="segment seg-list">L</span
+            ><span class="segment seg-ind">17110</span
+            ><span class="segment seg-state">MH</span
+            ><span class="segment seg-year">1973</span
+            ><span class="segment seg-type">PLC</span
+            ><span class="segment seg-reg">019786</span>
+          </div>
+          <div class="art-key" aria-hidden="true">
+            <span><i class="key-list"></i>Listing</span
+            ><span><i class="key-ind"></i>Industry</span
+            ><span><i class="key-state"></i>State</span
+            ><span><i class="key-year"></i>Year</span
+            ><span><i class="key-type"></i>Type</span
+            ><span><i class="key-reg"></i>Reg. no.</span>
+          </div>
+        </div>
+      </section>
+      <section class="workspace" aria-label="Identifier checker">
+        <div class="workspace-head">
+          <div class="section-heading">
+            <span class="section-icon"
+              ><svg class="icon"><use href="#i-grid" /></svg
+            ></span>
+            <div>
+              <div class="overline">WORKSPACE</div>
+              <h2>Check identifiers</h2>
+            </div>
+          </div>
+          <span class="local-badge"
+            ><svg class="icon"><use href="#i-lock" /></svg> Processed in your
+            browser</span
+          >
+        </div>
+        <div class="workspace-grid">
+          <form id="checker-form" class="input-panel">
+            <div class="panel-heading">
+              <span class="step-number">01</span>
+              <h3>Input</h3>
+            </div>
+            <label for="identifiers">CINs or LLPINs</label>
+            <p class="field-hint" id="input-hint">
+              Enter one identifier per line.
+            </p>
+            <textarea
+              id="identifiers"
+              aria-describedby="input-hint"
+              spellcheck="false"
+              autocapitalize="characters"
+              placeholder="L17110MH1973PLC019786&#10;AAA-1234"
+            ></textarea>
+            <div class="input-tools">
+              <span id="input-count">0 lines</span>
+              <div>
+                <button type="button" id="example-button" class="text-button">
+                  Load example</button
+                ><span class="tool-divider"></span
+                ><button type="button" id="clear-button" class="text-button">
+                  Clear
+                </button>
+              </div>
+            </div>
+            <button class="primary-button" type="submit">
+              Check identifiers <svg class="icon"><use href="#i-arrow" /></svg>
+            </button>
+          </form>
+          <section class="output-panel" aria-labelledby="results-title">
+            <div class="output-heading">
+              <div class="panel-heading">
+                <span class="step-number">02</span>
+                <h3 id="results-title">Results</h3>
+              </div>
+              <span id="results-count" class="count-badge">0 checked</span>
+            </div>
+            <div class="result-controls">
+              <label class="filter-label" for="filter-select">Show</label
+              ><select id="filter-select" aria-label="Filter results">
+                <option value="all">All results</option>
+                <option value="valid">Valid only</option>
+                <option value="invalid">Invalid only</option></select
+              ><button
+                type="button"
+                id="export-button"
+                class="export-button"
+                disabled
+              >
+                <svg class="icon"><use href="#i-download" /></svg> Export CSV
+              </button>
+            </div>
+            <div id="results" class="results-list" aria-live="polite"></div>
+            <div id="empty-results" class="empty-state">
+              <div class="empty-icon">
+                <svg class="icon"><use href="#i-file" /></svg
+                ><span
+                  ><svg class="icon"><use href="#i-check" /></svg
+                ></span>
+              </div>
+              <h4>No results yet</h4>
+              <p>Check a list of identifiers to see their details here.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section id="how-it-works" class="guide-section">
+        <div class="guide-intro">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span> Getting started
+          </div>
+          <h2>How it works</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span>01</span>
+            <h3>Paste your list</h3>
+            <p>Add one CIN or LLPIN per line. You can mix both formats.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Check the format</h3>
+            <p>Run the check to identify valid structures and any issues.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Review and export</h3>
+            <p>Explore the decoded fields or download the results as a CSV.</p>
+          </article>
+        </div>
+      </section>
+      <section id="format-guide" class="format-guide">
+        <div class="eyebrow"><span class="eyebrow-line"></span> Reference</div>
+        <h2>Format guide</h2>
+        <div class="format-grid">
+          <article>
+            <h3>Corporate Identity Number <span>CIN</span></h3>
+            <p>
+              A 21-character identifier for an Indian company. It includes
+              listing status, industry code, state, incorporation year, company
+              type and registration number.
+            </p>
+            <code>L17110MH1973PLC019786</code>
+          </article>
+          <article>
+            <h3>LLP Identification Number <span>LLPIN</span></h3>
+            <p>
+              Three letters followed by a hyphen and four digits. An LLPIN does
+              not encode state, year or listing status.
+            </p>
+            <code>AAA-1234</code>
+          </article>
+        </div>
+        <p class="guide-note">
+          Format checks do not confirm registration with the Ministry of
+          Corporate Affairs.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><strong>FileSure</strong> <span>·</span> Company research tools</div>
+      <a href="#">Back to top ↑</a>
+    </footer>
+    <script defer src="./assets/app.js"></script>
+  </body>
+</html>
