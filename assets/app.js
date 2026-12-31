@@ -158,7 +158,6 @@ function checkBatch(text, currentYear = new Date().getFullYear()) {
     .map((line) => checkIdentifier(line, currentYear));
 }
 
-import { checkBatch } from "./checker.js";
 
 const get = (id) => document.getElementById(id);
 const input = get("identifiers");

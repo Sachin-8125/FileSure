@@ -4,7 +4,7 @@ const checker = (await readFile("src/checker.js", "utf8")).replaceAll(
   "function ",
 );
 const ui = (await readFile("src/main.js", "utf8")).replace(
-  "import { checkBatch } from './checker.js';",
+  /^import \{ checkBatch \} from ["']\.\/checker\.js["'];\r?\n/m,
   "",
 );
 await mkdir("assets", { recursive: true });

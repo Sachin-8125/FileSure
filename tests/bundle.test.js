@@ -10,7 +10,7 @@ test("the static bundle matches the source", async () => {
     "function ",
   );
   const ui = (await read("src/main.js")).replace(
-    "import { checkBatch } from './checker.js';",
+    /^import \{ checkBatch \} from ["']\.\/checker\.js["'];\r?\n/m,
     "",
   );
   const expected =
