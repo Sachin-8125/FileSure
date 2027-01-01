@@ -8,7 +8,7 @@ Sessions dir: C:\Users\ACER\.codex\sessions
 Archived sessions dir: C:\Users\ACER\.codex\archived_sessions
 Export profile: readable
 Path style: short
-Sessions exported: 5
+Sessions exported: 4
 Active sessions: 5
 Archived sessions: 0
 Attachment occurrences: 0
@@ -17,7 +17,7 @@ Unique asset bytes: 0
 Deduplicated asset bytes saved: 0
 
 Projects:
-- C:\Users\ACER\OneDrive\Documents\ChatGPT\file-sure: 5
+- C:\Users\ACER\OneDrive\Documents\ChatGPT\file-sure: 4
 
 Notes:
 - md/ contains classified, derived reading views.
