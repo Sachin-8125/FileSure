@@ -1,0 +1,1078 @@
+{
+  "archive_format_version": 1,
+  "coverage_schema_version": 1,
+  "coverage": {
+    "scope": "REQUESTED_GENERATION",
+    "status_axes": {
+      "source_integrity": {
+        "status": "VERIFIED_READ_RANGES",
+        "proves": "Every byte range used by this generation was read from a stable regular file; declared prefix or full-file hashes apply only at export time.",
+        "does_not_prove": "Unread suffixes, future file state, or the existence of unreferenced missing files."
+      },
+      "logical_reconstruction": {
+        "status": "VERIFIED_PER_LOGICAL_THREAD",
+        "proves": "Each logical thread reports SINGLE_SOURCE or CHAIN_VALID from explicit local evidence.",
+        "does_not_prove": "That no additional unreferenced physical segment exists outside the inventoried local sources."
+      },
+      "reading_view_coverage": {
+        "status": "INDETERMINATE",
+        "proves": "Outer records and inner units are counted on separate levels with disjoint classifications and dispositions.",
+        "does_not_prove": "That unknown valid types contain no omitted conversation content."
+      }
+    },
+    "formats": {
+      "raw_jsonl": {
+        "role": "CANONICAL_SOURCE_SNAPSHOT",
+        "status": "NOT_INCLUDED"
+      },
+      "manifest_json": {
+        "role": "STRUCTURED_SOURCE_AND_COVERAGE_METADATA",
+        "status": "VERIFIED_AT_EXPORT"
+      },
+      "html": {
+        "role": "METADATA_INDEX",
+        "status": "VERIFIED_AT_EXPORT"
+      },
+      "markdown": {
+        "role": "DERIVED_READING_VIEW",
+        "status": "VERIFIED_AT_EXPORT"
+      },
+      "docx": {
+        "role": "DERIVED_READING_VIEW",
+        "status": "NOT_GENERATED"
+      },
+      "pdf": {
+        "role": "DERIVED_READING_VIEW",
+        "status": "NOT_GENERATED"
+      }
+    },
+    "physical_sources": [
+      {
+        "source_id": "source-0001",
+        "thread_id": "01a2c704-f572-7642-996c-6e067b3aa15d",
+        "rollout_id": "01a2c704-f572-7642-996c-6e067b3aa15d",
+        "storage": "active",
+        "source_root": "sessions",
+        "source_relative_path": "2026/12/30/rollout-2026-12-30T18-25-20-01a2c704-f572-7642-996c-6e067b3aa15d.jsonl",
+        "source_representation": "jsonl",
+        "full_size_bytes": "2361242",
+        "full_sha256": "c7e32b3d5320652377513067eb84dd4b39554cee857c8a786aec45841f4a9226",
+        "full_file_record_count": 715,
+        "usages": [
+          {
+            "logical_thread_id": "01a2c704-f572-7642-996c-6e067b3aa15d",
+            "relation_status": "CANONICAL_SOURCE",
+            "canonical_source_id": null,
+            "identity_evidence": null,
+            "read_ranges": [
+              {
+                "kind": "FULL_FILE",
+                "start_byte_offset": "0",
+                "end_byte_offset": "2361242",
+                "record_count": 715,
+                "record_count_basis": "PARSED_READ_RANGE",
+                "outer_records": {
+                  "total": 715,
+                  "classifications": {
+                    "KNOWN_CONTENT_RECORD": 501,
+                    "KNOWN_CONTROL_RECORD": 103,
+                    "UNKNOWN_RECORD_TYPE": 111,
+                    "SCHEMA_INVALID_RECORD": 0
+                  },
+                  "classification_basis": "PARSED_READ_RANGE"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_id": "source-0002",
+        "thread_id": "01a2c707-85c4-7010-a706-55d306276a9f",
+        "rollout_id": "01a2c707-85c4-7010-a706-55d306276a9f",
+        "storage": "active",
+        "source_root": "sessions",
+        "source_relative_path": "2026/12/30/rollout-2026-12-30T18-28-08-01a2c707-85c4-7010-a706-55d306276a9f.jsonl",
+        "source_representation": "jsonl",
+        "full_size_bytes": "399528",
+        "full_sha256": "efd8abd4b97cab2b4f796065a76f372e1dfcc99e01b938f8cbf4c0d4b931b2f6",
+        "full_file_record_count": 95,
+        "usages": [
+          {
+            "logical_thread_id": "01a2c707-85c4-7010-a706-55d306276a9f",
+            "relation_status": "CANONICAL_SOURCE",
+            "canonical_source_id": null,
+            "identity_evidence": null,
+            "read_ranges": [
+              {
+                "kind": "FULL_FILE",
+                "start_byte_offset": "0",
+                "end_byte_offset": "399528",
+                "record_count": 95,
+                "record_count_basis": "PARSED_READ_RANGE",
+                "outer_records": {
+                  "total": 95,
+                  "classifications": {
+                    "KNOWN_CONTENT_RECORD": 68,
+                    "KNOWN_CONTROL_RECORD": 16,
+                    "UNKNOWN_RECORD_TYPE": 11,
+                    "SCHEMA_INVALID_RECORD": 0
+                  },
+                  "classification_basis": "PARSED_READ_RANGE"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_id": "source-0003",
+        "thread_id": "01a2c707-9669-7130-b662-251b11708412",
+        "rollout_id": "01a2c707-9669-7130-b662-251b11708412",
+        "storage": "active",
+        "source_root": "sessions",
+        "source_relative_path": "2026/12/30/rollout-2026-12-30T18-28-13-01a2c707-9669-7130-b662-251b11708412.jsonl",
+        "source_representation": "jsonl",
+        "full_size_bytes": "291423",
+        "full_sha256": "7de9704f55a530b3d1d9d06cd86d6b2c37741f78952648788122844973abd94a",
+        "full_file_record_count": 67,
+        "usages": [
+          {
+            "logical_thread_id": "01a2c707-9669-7130-b662-251b11708412",
+            "relation_status": "CANONICAL_SOURCE",
+            "canonical_source_id": null,
+            "identity_evidence": null,
+            "read_ranges": [
+              {
+                "kind": "FULL_FILE",
+                "start_byte_offset": "0",
+                "end_byte_offset": "291423",
+                "record_count": 67,
+                "record_count_basis": "PARSED_READ_RANGE",
+                "outer_records": {
+                  "total": 67,
+                  "classifications": {
+                    "KNOWN_CONTENT_RECORD": 40,
+                    "KNOWN_CONTROL_RECORD": 21,
+                    "UNKNOWN_RECORD_TYPE": 6,
+                    "SCHEMA_INVALID_RECORD": 0
+                  },
+                  "classification_basis": "PARSED_READ_RANGE"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_id": "source-0004",
+        "thread_id": "01a2c70a-9c14-7d10-bc4b-f2ef52252c3f",
+        "rollout_id": "01a2c70a-9c14-7d10-bc4b-f2ef52252c3f",
+        "storage": "active",
+        "source_root": "sessions",
+        "source_relative_path": "2026/12/30/rollout-2026-12-30T18-31-31-01a2c70a-9c14-7d10-bc4b-f2ef52252c3f.jsonl",
+        "source_representation": "jsonl",
+        "full_size_bytes": "729005",
+        "full_sha256": "384e4f69a55044734e65c2ae56227c58d2f2cf0af444c3fd9ce3d305f471438c",
+        "full_file_record_count": 166,
+        "usages": [
+          {
+            "logical_thread_id": "01a2c70a-9c14-7d10-bc4b-f2ef52252c3f",
+            "relation_status": "CANONICAL_SOURCE",
+            "canonical_source_id": null,
+            "identity_evidence": null,
+            "read_ranges": [
+              {
+                "kind": "FULL_FILE",
+                "start_byte_offset": "0",
+                "end_byte_offset": "729005",
+                "record_count": 166,
+                "record_count_basis": "PARSED_READ_RANGE",
+                "outer_records": {
+                  "total": 166,
+                  "classifications": {
+                    "KNOWN_CONTENT_RECORD": 138,
+                    "KNOWN_CONTROL_RECORD": 16,
+                    "UNKNOWN_RECORD_TYPE": 12,
+                    "SCHEMA_INVALID_RECORD": 0
+                  },
+                  "classification_basis": "PARSED_READ_RANGE"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source_id": "source-0005",
+        "thread_id": "01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb",
+        "rollout_id": "01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb",
+        "storage": "active",
+        "source_root": "sessions",
+        "source_relative_path": "2026/12/31/rollout-2026-12-31T18-49-20-01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb.jsonl",
+        "source_representation": "jsonl",
+        "full_size_bytes": "284212",
+        "full_sha256": "5ac608b99cfe713c1456d575bd9a357b0d900d040739b6c53779bf2bb469fbca",
+        "full_file_record_count": 96,
+        "usages": [
+          {
+            "logical_thread_id": "01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb",
+            "relation_status": "CANONICAL_SOURCE",
+            "canonical_source_id": null,
+            "identity_evidence": null,
+            "read_ranges": [
+              {
+                "kind": "FULL_FILE",
+                "start_byte_offset": "0",
+                "end_byte_offset": "284212",
+                "record_count": 96,
+                "record_count_basis": "PARSED_READ_RANGE",
+                "outer_records": {
+                  "total": 96,
+                  "classifications": {
+                    "KNOWN_CONTENT_RECORD": 64,
+                    "KNOWN_CONTROL_RECORD": 19,
+                    "UNKNOWN_RECORD_TYPE": 13,
+                    "SCHEMA_INVALID_RECORD": 0
+                  },
+                  "classification_basis": "PARSED_READ_RANGE"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "logical_threads": [
+      {
+        "session_id": "01a2c704-f572-7642-996c-6e067b3aa15d",
+        "physical_source_ids": [
+          "source-0001"
+        ],
+        "reconstruction": {
+          "status": "SINGLE_SOURCE",
+          "proves": "The logical view uses one inventoried physical source and no history_base chain was claimed.",
+          "does_not_prove": "A physically absent file that no present source references can be detected from the local inventory."
+        },
+        "outer_records": {
+          "total": 715,
+          "classifications": {
+            "KNOWN_CONTENT_RECORD": 501,
+            "KNOWN_CONTROL_RECORD": 103,
+            "UNKNOWN_RECORD_TYPE": 111,
+            "SCHEMA_INVALID_RECORD": 0
+          }
+        },
+        "inner_units": {
+          "total": 612,
+          "dispositions": {
+            "RENDERED": 17,
+            "SUPPRESSED_BY_PROFILE": 184,
+            "MIRRORED_OR_DEDUPLICATED": 0,
+            "KNOWN_CONTENT_RAW_ONLY": 100,
+            "UNKNOWN_RAW_ONLY": 311,
+            "SCHEMA_INVALID_RAW_ONLY": 0
+          }
+        },
+        "anomalies": {
+          "duplicate_ordinal": 0,
+          "regressive_ordinal": 0,
+          "skipped_ordinal": 0,
+          "invalid_ordinal": 0,
+          "unknown_outer_record_type": 111,
+          "unknown_inner_type": 200,
+          "tool_output_no_call_id_present": 0,
+          "tool_output_empty_call_id": 0,
+          "tool_output_invalid_call_id": 0,
+          "tool_output_unmatched_call_id": 0,
+          "tool_output_ambiguous_call_id": 0,
+          "present_but_unlinked_segment": 0,
+          "ambiguous_segment_order": 0
+        },
+        "tool_output_linkage": {
+          "MATCHED": 92,
+          "NO_CALL_ID_PRESENT": 0,
+          "EMPTY_CALL_ID": 0,
+          "UNMATCHED": 0,
+          "AMBIGUOUS_CALL_ID": 0,
+          "SCHEMA_INVALID_CALL_ID": 0
+        },
+        "reading_view": {
+          "profile": "readable",
+          "status": "INDETERMINATE",
+          "proves": "Every counted inner unit has exactly one disposition in the shared reading model for this profile.",
+          "does_not_prove": "Unknown or schema-invalid units contain no conversation content; format rendering is byte-identical to Raw."
+        },
+        "semantic_gaps": [
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "item_completed",
+            "count": 187
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "raw_response_completed",
+            "count": 5
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "thread_settings_applied",
+            "count": 2
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "inter_agent_communication_metadata",
+            "inner_type": "empty_string",
+            "count": 5
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "token_usage_record",
+            "inner_type": "empty_string",
+            "count": 96
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "world_state",
+            "inner_type": "empty_string",
+            "count": 10
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "additional_tools",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "agent_message",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "session_id": "01a2c707-85c4-7010-a706-55d306276a9f",
+        "physical_source_ids": [
+          "source-0002"
+        ],
+        "reconstruction": {
+          "status": "SINGLE_SOURCE",
+          "proves": "The logical view uses one inventoried physical source and no history_base chain was claimed.",
+          "does_not_prove": "A physically absent file that no present source references can be detected from the local inventory."
+        },
+        "outer_records": {
+          "total": 95,
+          "classifications": {
+            "KNOWN_CONTENT_RECORD": 68,
+            "KNOWN_CONTROL_RECORD": 16,
+            "UNKNOWN_RECORD_TYPE": 11,
+            "SCHEMA_INVALID_RECORD": 0
+          }
+        },
+        "inner_units": {
+          "total": 79,
+          "dispositions": {
+            "RENDERED": 8,
+            "SUPPRESSED_BY_PROFILE": 23,
+            "MIRRORED_OR_DEDUPLICATED": 0,
+            "KNOWN_CONTENT_RAW_ONLY": 19,
+            "UNKNOWN_RAW_ONLY": 29,
+            "SCHEMA_INVALID_RAW_ONLY": 0
+          }
+        },
+        "anomalies": {
+          "duplicate_ordinal": 0,
+          "regressive_ordinal": 0,
+          "skipped_ordinal": 0,
+          "invalid_ordinal": 0,
+          "unknown_outer_record_type": 11,
+          "unknown_inner_type": 18,
+          "tool_output_no_call_id_present": 0,
+          "tool_output_empty_call_id": 0,
+          "tool_output_invalid_call_id": 0,
+          "tool_output_unmatched_call_id": 0,
+          "tool_output_ambiguous_call_id": 0,
+          "present_but_unlinked_segment": 0,
+          "ambiguous_segment_order": 0
+        },
+        "tool_output_linkage": {
+          "MATCHED": 11,
+          "NO_CALL_ID_PRESENT": 0,
+          "EMPTY_CALL_ID": 0,
+          "UNMATCHED": 0,
+          "AMBIGUOUS_CALL_ID": 0,
+          "SCHEMA_INVALID_CALL_ID": 0
+        },
+        "reading_view": {
+          "profile": "readable",
+          "status": "INDETERMINATE",
+          "proves": "Every counted inner unit has exactly one disposition in the shared reading model for this profile.",
+          "does_not_prove": "Unknown or schema-invalid units contain no conversation content; format rendering is byte-identical to Raw."
+        },
+        "semantic_gaps": [
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "item_completed",
+            "count": 15
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "thread_settings_applied",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "inter_agent_communication_metadata",
+            "inner_type": "empty_string",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "token_usage_record",
+            "inner_type": "empty_string",
+            "count": 8
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "world_state",
+            "inner_type": "empty_string",
+            "count": 2
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "additional_tools",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "agent_message",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "session_id": "01a2c707-9669-7130-b662-251b11708412",
+        "physical_source_ids": [
+          "source-0003"
+        ],
+        "reconstruction": {
+          "status": "SINGLE_SOURCE",
+          "proves": "The logical view uses one inventoried physical source and no history_base chain was claimed.",
+          "does_not_prove": "A physically absent file that no present source references can be detected from the local inventory."
+        },
+        "outer_records": {
+          "total": 67,
+          "classifications": {
+            "KNOWN_CONTENT_RECORD": 40,
+            "KNOWN_CONTROL_RECORD": 21,
+            "UNKNOWN_RECORD_TYPE": 6,
+            "SCHEMA_INVALID_RECORD": 0
+          }
+        },
+        "inner_units": {
+          "total": 46,
+          "dispositions": {
+            "RENDERED": 14,
+            "SUPPRESSED_BY_PROFILE": 0,
+            "MIRRORED_OR_DEDUPLICATED": 0,
+            "KNOWN_CONTENT_RAW_ONLY": 7,
+            "UNKNOWN_RAW_ONLY": 25,
+            "SCHEMA_INVALID_RAW_ONLY": 0
+          }
+        },
+        "anomalies": {
+          "duplicate_ordinal": 0,
+          "regressive_ordinal": 0,
+          "skipped_ordinal": 0,
+          "invalid_ordinal": 0,
+          "unknown_outer_record_type": 6,
+          "unknown_inner_type": 19,
+          "tool_output_no_call_id_present": 0,
+          "tool_output_empty_call_id": 0,
+          "tool_output_invalid_call_id": 0,
+          "tool_output_unmatched_call_id": 0,
+          "tool_output_ambiguous_call_id": 0,
+          "present_but_unlinked_segment": 0,
+          "ambiguous_segment_order": 0
+        },
+        "tool_output_linkage": {
+          "MATCHED": 0,
+          "NO_CALL_ID_PRESENT": 0,
+          "EMPTY_CALL_ID": 0,
+          "UNMATCHED": 0,
+          "AMBIGUOUS_CALL_ID": 0,
+          "SCHEMA_INVALID_CALL_ID": 0
+        },
+        "reading_view": {
+          "profile": "readable",
+          "status": "INDETERMINATE",
+          "proves": "Every counted inner unit has exactly one disposition in the shared reading model for this profile.",
+          "does_not_prove": "Unknown or schema-invalid units contain no conversation content; format rendering is byte-identical to Raw."
+        },
+        "semantic_gaps": [
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "item_completed",
+            "count": 10
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "thread_settings_applied",
+            "count": 5
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "token_usage_record",
+            "inner_type": "empty_string",
+            "count": 5
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "world_state",
+            "inner_type": "empty_string",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "additional_tools",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "agent_message",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "session_id": "01a2c70a-9c14-7d10-bc4b-f2ef52252c3f",
+        "physical_source_ids": [
+          "source-0004"
+        ],
+        "reconstruction": {
+          "status": "SINGLE_SOURCE",
+          "proves": "The logical view uses one inventoried physical source and no history_base chain was claimed.",
+          "does_not_prove": "A physically absent file that no present source references can be detected from the local inventory."
+        },
+        "outer_records": {
+          "total": 166,
+          "classifications": {
+            "KNOWN_CONTENT_RECORD": 138,
+            "KNOWN_CONTROL_RECORD": 16,
+            "UNKNOWN_RECORD_TYPE": 12,
+            "SCHEMA_INVALID_RECORD": 0
+          }
+        },
+        "inner_units": {
+          "total": 150,
+          "dispositions": {
+            "RENDERED": 10,
+            "SUPPRESSED_BY_PROFILE": 65,
+            "MIRRORED_OR_DEDUPLICATED": 0,
+            "KNOWN_CONTENT_RAW_ONLY": 41,
+            "UNKNOWN_RAW_ONLY": 34,
+            "SCHEMA_INVALID_RAW_ONLY": 0
+          }
+        },
+        "anomalies": {
+          "duplicate_ordinal": 0,
+          "regressive_ordinal": 0,
+          "skipped_ordinal": 0,
+          "invalid_ordinal": 0,
+          "unknown_outer_record_type": 12,
+          "unknown_inner_type": 22,
+          "tool_output_no_call_id_present": 0,
+          "tool_output_empty_call_id": 0,
+          "tool_output_invalid_call_id": 0,
+          "tool_output_unmatched_call_id": 0,
+          "tool_output_ambiguous_call_id": 0,
+          "present_but_unlinked_segment": 0,
+          "ambiguous_segment_order": 0
+        },
+        "tool_output_linkage": {
+          "MATCHED": 32,
+          "NO_CALL_ID_PRESENT": 0,
+          "EMPTY_CALL_ID": 0,
+          "UNMATCHED": 0,
+          "AMBIGUOUS_CALL_ID": 0,
+          "SCHEMA_INVALID_CALL_ID": 0
+        },
+        "reading_view": {
+          "profile": "readable",
+          "status": "INDETERMINATE",
+          "proves": "Every counted inner unit has exactly one disposition in the shared reading model for this profile.",
+          "does_not_prove": "Unknown or schema-invalid units contain no conversation content; format rendering is byte-identical to Raw."
+        },
+        "semantic_gaps": [
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "item_completed",
+            "count": 17
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "thread_settings_applied",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "inter_agent_communication_metadata",
+            "inner_type": "empty_string",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "token_usage_record",
+            "inner_type": "empty_string",
+            "count": 8
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "world_state",
+            "inner_type": "empty_string",
+            "count": 3
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "additional_tools",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "agent_message",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "session_id": "01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb",
+        "physical_source_ids": [
+          "source-0005"
+        ],
+        "reconstruction": {
+          "status": "SINGLE_SOURCE",
+          "proves": "The logical view uses one inventoried physical source and no history_base chain was claimed.",
+          "does_not_prove": "A physically absent file that no present source references can be detected from the local inventory."
+        },
+        "outer_records": {
+          "total": 96,
+          "classifications": {
+            "KNOWN_CONTENT_RECORD": 64,
+            "KNOWN_CONTROL_RECORD": 19,
+            "UNKNOWN_RECORD_TYPE": 13,
+            "SCHEMA_INVALID_RECORD": 0
+          }
+        },
+        "inner_units": {
+          "total": 77,
+          "dispositions": {
+            "RENDERED": 6,
+            "SUPPRESSED_BY_PROFILE": 20,
+            "MIRRORED_OR_DEDUPLICATED": 0,
+            "KNOWN_CONTENT_RAW_ONLY": 15,
+            "UNKNOWN_RAW_ONLY": 36,
+            "SCHEMA_INVALID_RAW_ONLY": 0
+          }
+        },
+        "anomalies": {
+          "duplicate_ordinal": 0,
+          "regressive_ordinal": 0,
+          "skipped_ordinal": 0,
+          "invalid_ordinal": 0,
+          "unknown_outer_record_type": 13,
+          "unknown_inner_type": 23,
+          "tool_output_no_call_id_present": 0,
+          "tool_output_empty_call_id": 0,
+          "tool_output_invalid_call_id": 0,
+          "tool_output_unmatched_call_id": 0,
+          "tool_output_ambiguous_call_id": 0,
+          "present_but_unlinked_segment": 0,
+          "ambiguous_segment_order": 0
+        },
+        "tool_output_linkage": {
+          "MATCHED": 10,
+          "NO_CALL_ID_PRESENT": 0,
+          "EMPTY_CALL_ID": 0,
+          "UNMATCHED": 0,
+          "AMBIGUOUS_CALL_ID": 0,
+          "SCHEMA_INVALID_CALL_ID": 0
+        },
+        "reading_view": {
+          "profile": "readable",
+          "status": "INDETERMINATE",
+          "proves": "Every counted inner unit has exactly one disposition in the shared reading model for this profile.",
+          "does_not_prove": "Unknown or schema-invalid units contain no conversation content; format rendering is byte-identical to Raw."
+        },
+        "semantic_gaps": [
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "item_completed",
+            "count": 20
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_EVENT_PAYLOAD_TYPE",
+            "structure_path": "payload",
+            "record_type": "event_msg",
+            "inner_type": "thread_settings_applied",
+            "count": 2
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "token_usage_record",
+            "inner_type": "empty_string",
+            "count": 12
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_OUTER_RECORD_BODY",
+            "structure_path": "$",
+            "record_type": "world_state",
+            "inner_type": "empty_string",
+            "count": 1
+          },
+          {
+            "disposition": "UNKNOWN_RAW_ONLY",
+            "reason_code": "UNKNOWN_RESPONSE_ITEM_TYPE",
+            "structure_path": "payload",
+            "record_type": "response_item",
+            "inner_type": "additional_tools",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "canonical_representation": "raw_jsonl",
+  "canonical_representation_included": false,
+  "export_profile": "readable",
+  "formats": {
+    "raw": false,
+    "markdown": true,
+    "html": true,
+    "docx": false,
+    "pdf": false,
+    "attachments": true
+  },
+  "include_tools": false,
+  "replacement_history_in_reading_views": false,
+  "replacement_history_source_unchanged": true,
+  "session_model_histories": [
+    {
+      "session_id": "01a2c704-f572-7642-996c-6e067b3aa15d",
+      "models": [
+        "gpt-6-luna"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "session_id": "01a2c707-85c4-7010-a706-55d306276a9f",
+      "models": [],
+      "status": "WITHHELD_FORK_INHERITANCE"
+    },
+    {
+      "session_id": "01a2c707-9669-7130-b662-251b11708412",
+      "models": [
+        "codex-auto-review"
+      ],
+      "status": "CONFIRMED"
+    },
+    {
+      "session_id": "01a2c70a-9c14-7d10-bc4b-f2ef52252c3f",
+      "models": [],
+      "status": "WITHHELD_FORK_INHERITANCE"
+    },
+    {
+      "session_id": "01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb",
+      "models": [
+        "gpt-6-luna"
+      ],
+      "status": "CONFIRMED"
+    }
+  ],
+  "generated_at": "2027-01-01T04:59:09.929Z",
+  "codex_home": "C:\\Users\\ACER\\.codex",
+  "sessions_dir": "C:\\Users\\ACER\\.codex\\sessions",
+  "archived_sessions_dir": "C:\\Users\\ACER\\.codex\\archived_sessions",
+  "session_index": "C:\\Users\\ACER\\.codex\\session_index.jsonl",
+  "path_style": "short",
+  "assets_manifest": "assets/manifest.json",
+  "asset_occurrences": 0,
+  "unique_assets": 0,
+  "unique_asset_bytes": 0,
+  "deduplicated_asset_bytes_saved": 0,
+  "sessions": [
+    {
+      "project": "C:\\Users\\ACER\\OneDrive\\Documents\\ChatGPT\\file-sure",
+      "project_name": "file-sure",
+      "title": "build this project for below assignment. CIN checker Thank…",
+      "display_title": "build this project for below assignment. CIN checker Thank…",
+      "title_source": "session_index",
+      "indexed_title_status": "ACCEPTED",
+      "storage": "active",
+      "session_id": "01a2c704-f572-7642-996c-6e067b3aa15d",
+      "session_kind": "DIRECT_USER",
+      "started_at": "2026-12-30T12:55:20.839Z",
+      "updated_at": "2026-12-30T13:12:28.863Z",
+      "model": "gpt-6-luna",
+      "user_messages": 0,
+      "assistant_messages": 11,
+      "subagent_inputs": 0,
+      "automatic_runtime_contexts": 0,
+      "unclassified_user_role_records": 6,
+      "tool_events": 184,
+      "source_jsonl": "C:\\Users\\ACER\\.codex\\sessions\\2026\\12\\30\\rollout-2026-12-30T18-25-20-01a2c704-f572-7642-996c-6e067b3aa15d.jsonl",
+      "source_original_filename": "rollout-2026-12-30T18-25-20-01a2c704-f572-7642-996c-6e067b3aa15d.jsonl",
+      "source_root": "sessions",
+      "source_relative_path": "2026/12/30/rollout-2026-12-30T18-25-20-01a2c704-f572-7642-996c-6e067b3aa15d.jsonl",
+      "markdown_file": "md\\p001-file-sure\\s0001.md",
+      "raw_export_file": "",
+      "raw_export_name": "",
+      "raw_sha256": "",
+      "raw_size_bytes": null,
+      "snapshot_status": "NOT_INCLUDED",
+      "raw_copy_status": "NOT_INCLUDED",
+      "raw_verified_at": null,
+      "source_snapshot_before_size_bytes": null,
+      "source_snapshot_before_mtime_ms": null,
+      "source_snapshot_after_size_bytes": null,
+      "source_snapshot_after_mtime_ms": null,
+      "jsonl_line_count": 715,
+      "parsed_event_count": 715,
+      "invalid_jsonl_line_count": 0
+    },
+    {
+      "project": "C:\\Users\\ACER\\OneDrive\\Documents\\ChatGPT\\file-sure",
+      "project_name": "file-sure",
+      "title": "Subagent session 01a2c707…",
+      "display_title": "Subagent session 01a2c707…",
+      "title_source": "neutral_subagent",
+      "indexed_title_status": "NOT_PRESENT",
+      "storage": "active",
+      "session_id": "01a2c707-85c4-7010-a706-55d306276a9f",
+      "session_kind": "SUBAGENT",
+      "started_at": "2026-12-30T12:58:08.795Z",
+      "updated_at": "2026-12-30T13:01:24.816Z",
+      "model": "",
+      "user_messages": 0,
+      "assistant_messages": 3,
+      "subagent_inputs": 0,
+      "automatic_runtime_contexts": 0,
+      "unclassified_user_role_records": 5,
+      "tool_events": 23,
+      "source_jsonl": "C:\\Users\\ACER\\.codex\\sessions\\2026\\12\\30\\rollout-2026-12-30T18-28-08-01a2c707-85c4-7010-a706-55d306276a9f.jsonl",
+      "source_original_filename": "rollout-2026-12-30T18-28-08-01a2c707-85c4-7010-a706-55d306276a9f.jsonl",
+      "source_root": "sessions",
+      "source_relative_path": "2026/12/30/rollout-2026-12-30T18-28-08-01a2c707-85c4-7010-a706-55d306276a9f.jsonl",
+      "markdown_file": "md\\p001-file-sure\\s0002.md",
+      "raw_export_file": "",
+      "raw_export_name": "",
+      "raw_sha256": "",
+      "raw_size_bytes": null,
+      "snapshot_status": "NOT_INCLUDED",
+      "raw_copy_status": "NOT_INCLUDED",
+      "raw_verified_at": null,
+      "source_snapshot_before_size_bytes": null,
+      "source_snapshot_before_mtime_ms": null,
+      "source_snapshot_after_size_bytes": null,
+      "source_snapshot_after_mtime_ms": null,
+      "jsonl_line_count": 95,
+      "parsed_event_count": 95,
+      "invalid_jsonl_line_count": 0
+    },
+    {
+      "project": "C:\\Users\\ACER\\OneDrive\\Documents\\ChatGPT\\file-sure",
+      "project_name": "file-sure",
+      "title": "Guardian review",
+      "display_title": "Guardian review",
+      "title_source": "session_index",
+      "indexed_title_status": "ACCEPTED",
+      "storage": "active",
+      "session_id": "01a2c707-9669-7130-b662-251b11708412",
+      "session_kind": "SUBAGENT",
+      "started_at": "2026-12-30T12:58:13.085Z",
+      "updated_at": "2026-12-30T13:11:36.068Z",
+      "model": "codex-auto-review",
+      "user_messages": 0,
+      "assistant_messages": 5,
+      "subagent_inputs": 0,
+      "automatic_runtime_contexts": 0,
+      "unclassified_user_role_records": 9,
+      "tool_events": 0,
+      "source_jsonl": "C:\\Users\\ACER\\.codex\\sessions\\2026\\12\\30\\rollout-2026-12-30T18-28-13-01a2c707-9669-7130-b662-251b11708412.jsonl",
+      "source_original_filename": "rollout-2026-12-30T18-28-13-01a2c707-9669-7130-b662-251b11708412.jsonl",
+      "source_root": "sessions",
+      "source_relative_path": "2026/12/30/rollout-2026-12-30T18-28-13-01a2c707-9669-7130-b662-251b11708412.jsonl",
+      "markdown_file": "md\\p001-file-sure\\s0003.md",
+      "raw_export_file": "",
+      "raw_export_name": "",
+      "raw_sha256": "",
+      "raw_size_bytes": null,
+      "snapshot_status": "NOT_INCLUDED",
+      "raw_copy_status": "NOT_INCLUDED",
+      "raw_verified_at": null,
+      "source_snapshot_before_size_bytes": null,
+      "source_snapshot_before_mtime_ms": null,
+      "source_snapshot_after_size_bytes": null,
+      "source_snapshot_after_mtime_ms": null,
+      "jsonl_line_count": 67,
+      "parsed_event_count": 67,
+      "invalid_jsonl_line_count": 0
+    },
+    {
+      "project": "C:\\Users\\ACER\\OneDrive\\Documents\\ChatGPT\\file-sure",
+      "project_name": "file-sure",
+      "title": "Subagent session 01a2c70a…",
+      "display_title": "Subagent session 01a2c70a…",
+      "title_source": "neutral_subagent",
+      "indexed_title_status": "NOT_PRESENT",
+      "storage": "active",
+      "session_id": "01a2c70a-9c14-7d10-bc4b-f2ef52252c3f",
+      "session_kind": "SUBAGENT",
+      "started_at": "2026-12-30T13:01:31.183Z",
+      "updated_at": "2026-12-30T13:02:17.846Z",
+      "model": "",
+      "user_messages": 0,
+      "assistant_messages": 5,
+      "subagent_inputs": 0,
+      "automatic_runtime_contexts": 0,
+      "unclassified_user_role_records": 5,
+      "tool_events": 65,
+      "source_jsonl": "C:\\Users\\ACER\\.codex\\sessions\\2026\\12\\30\\rollout-2026-12-30T18-31-31-01a2c70a-9c14-7d10-bc4b-f2ef52252c3f.jsonl",
+      "source_original_filename": "rollout-2026-12-30T18-31-31-01a2c70a-9c14-7d10-bc4b-f2ef52252c3f.jsonl",
+      "source_root": "sessions",
+      "source_relative_path": "2026/12/30/rollout-2026-12-30T18-31-31-01a2c70a-9c14-7d10-bc4b-f2ef52252c3f.jsonl",
+      "markdown_file": "md\\p001-file-sure\\s0004.md",
+      "raw_export_file": "",
+      "raw_export_name": "",
+      "raw_sha256": "",
+      "raw_size_bytes": null,
+      "snapshot_status": "NOT_INCLUDED",
+      "raw_copy_status": "NOT_INCLUDED",
+      "raw_verified_at": null,
+      "source_snapshot_before_size_bytes": null,
+      "source_snapshot_before_mtime_ms": null,
+      "source_snapshot_after_size_bytes": null,
+      "source_snapshot_after_mtime_ms": null,
+      "jsonl_line_count": 166,
+      "parsed_event_count": 166,
+      "invalid_jsonl_line_count": 0
+    },
+    {
+      "project": "C:\\Users\\ACER\\OneDrive\\Documents\\ChatGPT\\file-sure",
+      "project_name": "file-sure",
+      "title": "show us your project, as you would in a live interview Imag…",
+      "display_title": "show us your project, as you would in a live interview Imag…",
+      "title_source": "session_index",
+      "indexed_title_status": "ACCEPTED",
+      "storage": "active",
+      "session_id": "01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb",
+      "session_kind": "DIRECT_USER",
+      "started_at": "2026-12-31T13:19:20.553Z",
+      "updated_at": "2026-12-31T13:22:43.091Z",
+      "model": "gpt-6-luna",
+      "user_messages": 0,
+      "assistant_messages": 3,
+      "subagent_inputs": 0,
+      "automatic_runtime_contexts": 0,
+      "unclassified_user_role_records": 3,
+      "tool_events": 20,
+      "source_jsonl": "C:\\Users\\ACER\\.codex\\sessions\\2026\\12\\31\\rollout-2026-12-31T18-49-20-01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb.jsonl",
+      "source_original_filename": "rollout-2026-12-31T18-49-20-01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb.jsonl",
+      "source_root": "sessions",
+      "source_relative_path": "2026/12/31/rollout-2026-12-31T18-49-20-01a2cc41-4704-7d30-8bfd-aed8bfa9a0bb.jsonl",
+      "markdown_file": "md\\p001-file-sure\\s0005.md",
+      "raw_export_file": "",
+      "raw_export_name": "",
+      "raw_sha256": "",
+      "raw_size_bytes": null,
+      "snapshot_status": "NOT_INCLUDED",
+      "raw_copy_status": "NOT_INCLUDED",
+      "raw_verified_at": null,
+      "source_snapshot_before_size_bytes": null,
+      "source_snapshot_before_mtime_ms": null,
+      "source_snapshot_after_size_bytes": null,
+      "source_snapshot_after_mtime_ms": null,
+      "jsonl_line_count": 96,
+      "parsed_event_count": 96,
+      "invalid_jsonl_line_count": 0
+    }
+  ]
+}
